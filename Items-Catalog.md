@@ -1,9 +1,9 @@
 
-### Description [^1]
+### Description 
 Item number ids are often used in functions to indicate the type of item to use or equip.
-[^1]: This table is based on weapons.sct.
 
- #
+aa[^1]
+ # 
 
 | Item id  | Item name | String ID |
 | --- | --------- | --------- |
@@ -120,3 +120,5 @@ Item number ids are often used in functions to indicate the type of item to use 
 | 111 | potwhite ||
 | 113 | nemsword ||
 | 114 | nemshld	| |
+
+[^1]:This table is based on weapons.sct.
