@@ -1,5 +1,4 @@
-# Docs
-Welcome to the docs, here i'll attempt to record all the nessicary information to use
+Welcome to the wiki, here i'll attempt to record all the nessicary information to use
 the tool in an effective way.
 
 
