@@ -4,14 +4,14 @@ Enemies number ids and string ids are often used in functions to indicate the ty
  
 #
 
-### Prefix [^2]
-#### If you use a function that identifies an enemy by its string ID then the first letter indicates its type:
+### Prefix
+If you use a function that identifies an enemy by its string ID then the first letter indicates its type:
  
   **'h'** - ``he becomes playable``, **'f'** - ``he is a foe``, **'n'** - ``he is neutral``
  
  If it starts with **'h'** but ends with **'.'** ``he is a friend but unplayable.``
 
- [^2]: _Adding such prefix (if it isn't there already) is mendatory_
+ _Adding such prefix (if it isn't there already) is mendatory_
 #
 
 | #ID | String ID | Full Name |
