@@ -12,3 +12,4 @@ the tool in an effective way.
 + [Items catalog](Items-catalog)
 + [Enemies catalog](Enemies-catalog)
 + [Characters catalog](Characters-catalog)
++ [Sound effects catalog](sound-effects-catalog)
