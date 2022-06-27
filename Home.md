@@ -1,1 +1,14 @@
-Welcome to the silver-reversing-sct wiki!
+Welcome to the wiki, here i'll attempt to record all the nessicary information to use
+the tool in an effective way.
+
+
+## Table of contents:
+
+### The .sct format
+
+### The .tsct format
+
+### Catalogs
++ [Items catalog](Items-catalog)
++ [Enemies catalog](Enemies-catalog)
++ [Characters catalog](Characters-catalog)
