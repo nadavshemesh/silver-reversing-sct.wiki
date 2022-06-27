@@ -9,6 +9,6 @@ the tool in an effective way.
 ### The .tsct format
 
 ### Catalogs
-+ [Items catalog](./catalog/items.md)
++ [Items catalog](Items-catalog)
 + [Enemies catalog](./catalog/enemies.md)
 + [Characters catalog](./catalog/characters.md)
