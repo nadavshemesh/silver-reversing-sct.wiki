@@ -2,8 +2,8 @@
 ### Description 
 Item number ids are often used in functions to indicate the type of item to use or equip.
 
- # 
-
+# 
+### Catalog
 | Item id  | Item name | String ID |
 | --- | --------- | --------- |
 |  0  |  fire  | F_MAGIC |
