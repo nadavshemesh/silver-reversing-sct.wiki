@@ -10,5 +10,5 @@ the tool in an effective way.
 
 ### Catalogs
 + [Items catalog](Items-catalog)
-+ [Enemies catalog](./catalog/enemies.md)
-+ [Characters catalog](./catalog/characters.md)
++ [Enemies catalog](Enemies-catalog)
++ [Characters catalog](Characters-catalog)
