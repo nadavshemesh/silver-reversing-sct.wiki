@@ -1,6 +1,5 @@
 ### Description
 Enemies number ids and string ids are often used in functions to indicate the type of enemy character.
-[^1]: This table is based on chartemp.sct.
  
 #
 
@@ -13,7 +12,7 @@ If you use a function that identifies an enemy by its string ID then the first l
 
  _Adding such prefix (if it isn't there already) is mendatory_
 #
-
+### Catalog
 | #ID | String ID | Full Name |
 | --- | --------- | --------- |
 |  0  | ffirel  |	fireboss	 |
@@ -232,3 +231,5 @@ If you use a function that identifies an enemy by its string ID then the first l
 |  213  | nsumgol |  npc_golem	|
 |  214  | fboneye |  grow_boney_dont_drop_bombs	|
 |  215  | fratrptr |  fade_rat_raptor	|
+
+This table is based on chartemp.sct.
