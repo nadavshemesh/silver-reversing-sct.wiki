@@ -13,4 +13,4 @@ the tool in an effective way.
 + [Enemies catalog](Enemies-catalog)
 + [Characters catalog](Characters-catalog)
 + [Sound effects catalog](sound-effects-catalog)
-+ [Game Variables catalog](gamevars-catalog)
++ [Game Variables catalog](game-variables-catalog)
