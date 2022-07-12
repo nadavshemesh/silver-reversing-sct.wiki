@@ -5,7 +5,7 @@ the tool in an effective way.
 ## Table of contents:
 
 ### The .sct format
-[The .sct file format from a binary standpoint](the-sct-format)
+[The .sct file format from a binary standpoint](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/sct/format.md)
 
 ### The .tsct format
 
