@@ -12,6 +12,6 @@ it's size is 36 (0x24) bytes long.
 - (offset: 0x1C) these 4 bytes are the [link table](sct-link) offset.
 - (offset: 0x20) these 4 bytes are an offset to the end of the file.
 
-<img src="../img/sct_header.png" />
+<img src="https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/img/sct_header.png" />
 
 [^1]: A script in an .sct file is a code block (list of instructions) to be executed. (similar to a void function).
