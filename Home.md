@@ -5,6 +5,7 @@ the tool in an effective way.
 ## Table of contents:
 
 ### The .sct format
+[The .sct file format from a binary standpoint](sct-format)
 
 ### The .tsct format
 
@@ -14,3 +15,4 @@ the tool in an effective way.
 + [Characters catalog](Characters-catalog)
 + [Sound effects catalog](sound-effects-catalog)
 + [Game Variables catalog](game-variables-catalog)
++ Game functions catalog (Incomplete)
