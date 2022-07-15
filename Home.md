@@ -13,6 +13,7 @@ the tool in an effective way.
 + [Items catalog](Items-catalog)
 + [Enemies catalog](Enemies-catalog)
 + [Characters catalog](Characters-catalog)
++ [Levels catalog](Levels-catalog)
 + [Sound effects catalog](sound-effects-catalog)
 + [Game Variables catalog](game-variables-catalog)
 + Game functions catalog (Incomplete)
