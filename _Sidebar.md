@@ -7,6 +7,8 @@
 
 [Characters catalog](Characters-catalog)
 
+[Levels catalog](Levels-catalog)
+
 [Sound effects catalog](sound-effects-catalog)
 
 [Game Variables catalog](game-variables-catalog)
