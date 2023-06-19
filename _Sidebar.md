@@ -11,7 +11,7 @@
 
 [Sound Effects Catalog](sound-effects-catalog)
 
-[3D Effects Catalog](3d-fx-catalog)
+[3D Effects Catalog](3d-effects-catalog)
 
 [Game Variables Catalog](game-variables-catalog)
 
