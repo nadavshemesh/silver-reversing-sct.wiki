@@ -15,6 +15,6 @@ the tool in an effective way.
 + [Characters Catalog](Characters-catalog)
 + [Levels Catalog](Levels-catalog)
 + [Sound Effects Catalog](sound-effects-catalog)
-+ [3D Effects Catalog](3d-effects-catalog)
++ [3D Effects Catalog](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/catalog/3d_fx.md)
 + [Game Variables Catalog](game-variables-catalog)
-+ [Game Functions Catalog (Incomplete)](game-functions-catalog)
++ [Game Functions Catalog (Incomplete)](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/catalog/functions.md)
