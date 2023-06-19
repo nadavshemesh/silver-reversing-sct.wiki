@@ -15,4 +15,4 @@
 
 [Game Variables Catalog](game-variables-catalog)
 
-[Game Functions Catalog (Incomplete)(game-functions-catalog)
+[Game Functions Catalog (Incomplete)](game-functions-catalog)
