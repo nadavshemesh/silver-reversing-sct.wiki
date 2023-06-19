@@ -1,16 +1,18 @@
 ## The .sct format
 [The .sct file format from a binary standpoint](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/sct/format.md)
 ## Catalogs
-[Items catalog](Items-catalog)
+[Items Catalog](Items-catalog)
 
-[Enemies catalog](Enemies-catalog)
+[Enemies Catalog](Enemies-catalog)
 
-[Characters catalog](Characters-catalog)
+[Characters Catalog](Characters-catalog)
 
-[Levels catalog](Levels-catalog)
+[Levels Catalog](Levels-catalog)
 
-[Sound effects catalog](sound-effects-catalog)
+[Sound Effects Catalog](sound-effects-catalog)
 
-[Game Variables catalog](game-variables-catalog)
+[3D Effects Catalog](3d-fx-catalog)
 
-Game functions catalog (Incomplete)
+[Game Variables Catalog](game-variables-catalog)
+
+[Game Functions Catalog (Incomplete)(game-functions-catalog)
