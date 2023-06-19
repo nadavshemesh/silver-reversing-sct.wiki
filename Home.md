@@ -10,10 +10,11 @@ the tool in an effective way.
 ### The .tsct format
 
 ### Catalogs
-+ [Items catalog](Items-catalog)
-+ [Enemies catalog](Enemies-catalog)
-+ [Characters catalog](Characters-catalog)
-+ [Levels catalog](Levels-catalog)
-+ [Sound effects catalog](sound-effects-catalog)
-+ [Game Variables catalog](game-variables-catalog)
-+ Game functions catalog (Incomplete)
++ [Items Catalog](Items-catalog)
++ [Enemies Catalog](Enemies-catalog)
++ [Characters Catalog](Characters-catalog)
++ [Levels Catalog](Levels-catalog)
++ [Sound Effects Catalog](sound-effects-catalog)
++ [3D Effects Catalog](3d-effects-catalog)
++ [Game Variables Catalog](game-variables-catalog)
++ [Game Functions Catalog (Incomplete)](game-functions-catalog)
