@@ -8,6 +8,10 @@ the tool in an effective way.
 [The .sct file format from a binary standpoint](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/sct/format.md)
 
 ### The .tsct format
+_in the writing_
+
+### Debug info
+[Activating the game's console](https://github.com/nadavshemesh/silver-reversing-sct/blob/master/docs/console/console.md)
 
 ### Catalogs
 + [Items Catalog](Items-catalog)
